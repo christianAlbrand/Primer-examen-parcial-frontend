@@ -1,0 +1,64 @@
+body{
+    margin: 1%;
+    padding: 0%;
+    background-color: lightcyan;
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+    font-family: cursive;
+}
+
+.cont-principal{
+    display: flex;
+    flex-direction: column;
+}
+
+p{
+    font-size: large;
+    font-family: cursive;
+}
+
+img{
+    max-width: 40%;
+    border-radius: 5%;
+    border: 3px solid black;
+}
+
+section{
+    max-width: 50%;
+}
+
+ol{
+    font-family:fantasy;
+}
+
+.section-frutas{
+    background-color: rgba(0, 255, 255, 0.093);
+    padding: 10px;
+}
+
+button{
+    border: 1px solid black;
+    background-color: lightskyblue;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+}
+
+.p-frutas{
+    font-style: italic;
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px){
+    img{
+        max-width: 30%;
+        margin-left: 33%;
+    }
+
+    section{
+        max-width: 100%;
+    }
+}
